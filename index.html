@@ -16,7 +16,9 @@
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#000000">
     <meta name="geo.region" content="GB-LND" />
-    <meta name="geo.placename" content="London" />
+    <meta name="geo.placename" content="London, SW1A 1AA" />
+    <meta name="geo.position" content="51.5010;-0.1416" />
+    <meta name="ICBM" content="51.5010, -0.1416" />
 
     <!-- Open Graph Meta Tags -->
     <meta property="og:locale" content="en_GB" />
@@ -54,6 +56,13 @@
             "url": "https://i.ibb.co/WvXbQ7Kw/Royal-Chauffeur.jpg"
           },
           "email": "royalchauffeur129@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "London, Birmingham SW1A 1AA",
+            "addressLocality": "London",
+            "postalCode": "SW1A 1AA",
+            "addressCountry": "GB"
+          },
           "sameAs": [
             "https://www.instagram.com/royalchauffeur885?stkn=eHBrZDRna3ZxMTk="
           ]
@@ -138,7 +147,7 @@
         html { scroll-behavior: smooth; }
         body { font-family: 'Inter', sans-serif; background-color: var(--bg-dark); color: var(--text-main); line-height: 1.6; overflow-x: hidden; }
         a { text-decoration: none; color: inherit; }
-        h1, h2, h3, .brand-logo { font-family: 'Cinzel', serif; }
+        h1, h2, h3, h4, .brand-logo { font-family: 'Cinzel', serif; }
 
         .skip-link {
             position: absolute;
@@ -648,12 +657,12 @@
 
                 <div class="input-box">
                     <label for="pickup_loc">Pickup Location or Airport</label>
-                    <input type="text" id="pickup_loc" name="Pickup Location" placeholder="e.g. Heathrow T5, Mayfair W1J, or Central London" required>
+                    <input type="text" id="pickup_loc" name="Pickup Location" placeholder="e.g. Heathrow T5, Mayfair W1J, or SW1A 1AA" required>
                 </div>
 
                 <div class="input-box">
                     <label for="dropoff_loc">Drop-off Destination or Hourly Hire</label>
-                    <input type="text" id="dropoff_loc" name="Drop-off Destination" placeholder="e.g. Knightsbridge, Canary Wharf, Bath, or 6 Hours" required>
+                    <input type="text" id="dropoff_loc" name="Drop-off Destination" placeholder="e.g. Knightsbridge, Birmingham, Bath, or 6 Hours" required>
                 </div>
 
                 <div class="input-box">
@@ -1183,12 +1192,15 @@
                     <p style="color: var(--text-sub); margin-bottom: 20px;">
                         Our dispatch desk handles bookings via web form, email, and WhatsApp across Central London, Heathrow, Gatwick, Birmingham, and Bath.
                     </p>
-                    <ul style="list-style: none; color: var(--text-main); font-size: 0.95rem; display: flex; flex-direction: column; gap: 10px;">
-                        <li><strong style="color: #ffffff;">Primary Area:</strong> Greater London, Heathrow &amp; Gatwick</li>
-                        <li><strong style="color: #ffffff;">Booking Channels:</strong> Online Quote Form, Email &amp; WhatsApp</li>
-                        <li><strong style="color: #ffffff;">Intercity Routes:</strong> Birmingham, Bath, Stonehenge &amp; Cotswolds</li>
-                        <li><strong style="color: #ffffff;">Email:</strong> <a href="mailto:royalchauffeur129@gmail.com" style="text-decoration: underline;">royalchauffeur129@gmail.com</a></li>
-                    </ul>
+                    <address style="font-style: normal;">
+                        <ul style="list-style: none; color: var(--text-main); font-size: 0.95rem; display: flex; flex-direction: column; gap: 10px;">
+                            <li><strong style="color: #ffffff;">Address:</strong> London, Birmingham SW1A 1AA, United Kingdom</li>
+                            <li><strong style="color: #ffffff;">Primary Area:</strong> Greater London, Heathrow &amp; Gatwick</li>
+                            <li><strong style="color: #ffffff;">Booking Channels:</strong> Online Quote Form, Email &amp; WhatsApp</li>
+                            <li><strong style="color: #ffffff;">Intercity Routes:</strong> Birmingham, Bath, Stonehenge &amp; Cotswolds</li>
+                            <li><strong style="color: #ffffff;">Email:</strong> <a href="mailto:royalchauffeur129@gmail.com" style="text-decoration: underline;">royalchauffeur129@gmail.com</a></li>
+                        </ul>
+                    </address>
                 </div>
             </div>
         </section>
@@ -1237,7 +1249,7 @@
 
                     <div class="input-box full-width">
                         <label for="message">Trip Details &amp; Notes</label>
-                        <textarea id="message" name="Trip Details" rows="4" placeholder="Include pickup/drop-off postcodes (e.g. W1J, SW1, EC2, B1, BA1), flight number, or schedule..."></textarea>
+                        <textarea id="message" name="Trip Details" rows="4" placeholder="Include pickup/drop-off postcodes (e.g. SW1A 1AA, W1J, SW1, EC2, B1, BA1), flight number, or schedule..."></textarea>
                     </div>
 
                     <div class="full-width" style="text-align: center; margin-top: 10px;">
@@ -1262,6 +1274,10 @@
                         <p style="color: var(--text-sub); font-size: 0.95rem; margin-top: 5px;">Chauffeur Operations &amp; Client Coordination</p>
 
                         <ul class="owner-info-list">
+                            <li>
+                                <strong style="color: #ffffff;">Location:</strong>
+                                <span>London, Birmingham SW1A 1AA, United Kingdom</span>
+                            </li>
                             <li>
                                 <strong style="color: #ffffff;">Email:</strong>
                                 <a href="mailto:royalchauffeur129@gmail.com">royalchauffeur129@gmail.com</a>
@@ -1292,12 +1308,15 @@
                     <img src="https://i.ibb.co/WvXbQ7Kw/Royal-Chauffeur.jpg" alt="Royal Chauffeur Service London logo" width="180" height="48" class="brand-logo-img" style="height: 48px; margin-bottom: 10px;" loading="lazy" decoding="async">
                 </a>
                 <p class="footer-desc">Royal Chauffeur Service London &mdash; Chauffeur in London, Heathrow, Gatwick, Birmingham, Stonehenge, and Bath via online and WhatsApp dispatch.</p>
-                <p class="footer-desc" style="margin-top: 10px; color: #ffffff;">
+                <address class="footer-desc" style="font-style: normal; margin-top: 10px; color: #ffffff;">
+                    <strong>Address:</strong> London, Birmingham SW1A 1AA, United Kingdom
+                </address>
+                <p class="footer-desc" style="margin-top: 8px; color: #ffffff;">
                     <strong>Email:</strong> <a href="mailto:royalchauffeur129@gmail.com" style="text-decoration: underline;">royalchauffeur129@gmail.com</a>
                 </p>
             </div>
             <div>
-                <h4 style="color: #FFF; font-size: 1rem; margin-bottom: 16px; font-family: 'Cinzel', serif;">UK Chauffeur Services</h4>
+                <h3 style="color: #FFF; font-size: 1rem; margin-bottom: 16px; font-family: 'Cinzel', serif;">UK Chauffeur Services</h3>
                 <ul class="footer-links-list" style="list-style: none; display: flex; flex-direction: column; gap: 8px; color: var(--text-sub); font-size: 0.9rem;">
                     <li><a href="#home">Chauffeur in London</a></li>
                     <li><a href="#uk-cities">London Hourly &amp; City Hire</a></li>
@@ -1311,7 +1330,7 @@
                 </ul>
             </div>
             <div>
-                <h4 style="color: #FFF; font-size: 1rem; margin-bottom: 16px; font-family: 'Cinzel', serif;">Site Pages</h4>
+                <h3 style="color: #FFF; font-size: 1rem; margin-bottom: 16px; font-family: 'Cinzel', serif;">Site Pages</h3>
                 <ul class="footer-links-list" style="list-style: none; display: flex; flex-direction: column; gap: 8px; color: var(--text-sub); font-size: 0.9rem;">
                     <li><a href="https://private-driver-no.vercel.app/About%20Us">About Us</a></li>
                     <li><a href="https://private-driver-no.vercel.app/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
@@ -1320,7 +1339,7 @@
                 </ul>
             </div>
             <div>
-                <h4 style="color: #FFF; font-size: 1rem; margin-bottom: 16px; font-family: 'Cinzel', serif;">Key Venues &amp; Hubs</h4>
+                <h3 style="color: #FFF; font-size: 1rem; margin-bottom: 16px; font-family: 'Cinzel', serif;">Key Venues &amp; Hubs</h3>
                 <ul class="footer-links-list" style="list-style: none; display: flex; flex-direction: column; gap: 8px; color: var(--text-sub); font-size: 0.9rem; margin-bottom: 16px;">
                     <li><a href="https://www.heathrow.com/" target="_blank" rel="noopener noreferrer">Heathrow Airport (LHR)</a></li>
                     <li><a href="https://www.birminghamairport.co.uk/" target="_blank" rel="noopener noreferrer">Birmingham Airport (BHX)</a></li>
