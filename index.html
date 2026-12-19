@@ -3,116 +3,345 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Domain expired</title>
-    <meta name="robots" content="noindex, nofollow, noarchive">
+    <title>Chauffeur Services Edinburgh | Luxury Private Driver &amp; Airport Transfers</title>
+    <meta name="description" content="Book premier chauffeur services in Edinburgh. Luxury Mercedes-Benz airport transfers from EDI, corporate executive travel, and private Scottish tours.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#000000">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- LocalBusiness Schema for Edinburgh SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LimousineService",
+      "name": "Chauffeur Services Edinburgh",
+      "description": "Luxury private chauffeur service in Edinburgh offering airport transfers, corporate travel, and private tours across Scotland and the UK.",
+      "areaServed": {
+        "@type": "City",
+        "name": "Edinburgh"
+      },
+      "serviceType": [
+        "Edinburgh Airport Transfers",
+        "Executive Corporate Chauffeur",
+        "Private Scotland Tours",
+        "City-to-City UK Transfers"
+      ],
+      "sameAs": [
+        "https://privatedriverengland.co.uk/"
+      ]
+    }
+    </script>
+
     <style>
+        :root {
+            --bg-dark: #060606;
+            --card-bg: rgba(18, 16, 12, 0.94);
+            --gold: #d4af37;
+            --gold-hover: #f0cf65;
+            --text-main: #ffffff;
+            --text-muted: rgba(255, 255, 255, 0.72);
+            --border-gold: rgba(212, 175, 55, 0.28);
+        }
+
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            -webkit-user-select: none;
-            user-select: none;
         }
 
-        html, body {
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
             width: 100%;
             min-height: 100vh;
             background: radial-gradient(circle at top, #17140b 0%, #060606 55%, #000000 100%);
-            color: #ffffff;
+            color: var(--text-main);
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 24px;
-            overflow: hidden;
+            line-height: 1.65;
+            padding: 0 20px;
         }
 
-        .card {
-            position: relative;
-            max-width: 680px;
-            width: 100%;
-            background: linear-gradient(145deg, rgba(20, 18, 12, 0.92), rgba(7, 7, 7, 0.96));
-            border: 1px solid rgba(212, 175, 55, 0.35);
-            border-radius: 24px;
-            padding: 52px 36px;
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+        }
+
+        /* Header / Hero */
+        header {
+            padding: 80px 0 60px;
             text-align: center;
-            box-shadow:
-                0 30px 90px rgba(0, 0, 0, 0.95),
-                0 0 0 1px rgba(255, 255, 255, 0.04) inset,
-                0 0 50px rgba(212, 175, 55, 0.08);
-            pointer-events: none;
         }
 
         .line {
             width: 64px;
             height: 2px;
-            margin: 0 auto 24px;
-            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            margin: 0 auto 22px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        }
+
+        .eyebrow {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 14px;
         }
 
         h1 {
             font-family: 'Cinzel', Georgia, serif;
-            font-size: clamp(1.45rem, 3.5vw, 2.2rem);
+            font-size: clamp(2rem, 4.5vw, 3.2rem);
             font-weight: 700;
             letter-spacing: 0.03em;
-            line-height: 1.35;
-            color: #ffffff;
-            margin-bottom: 16px;
+            line-height: 1.25;
+            margin-bottom: 20px;
             text-shadow: 0 4px 24px rgba(0, 0, 0, 0.8);
         }
 
-        p {
-            font-size: clamp(0.95rem, 2vw, 1.15rem);
-            font-weight: 500;
-            letter-spacing: 0.14em;
+        .hero-sub {
+            max-width: 720px;
+            margin: 0 auto 32px;
+            font-size: 1.05rem;
+            color: var(--text-muted);
+        }
+
+        .btn-gold {
+            display: inline-block;
+            background: linear-gradient(135deg, #d4af37, #b59227);
+            color: #000000;
+            font-weight: 600;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 999px;
+            letter-spacing: 0.06em;
             text-transform: uppercase;
-            color: #d4af37;
+            font-size: 0.9rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .line-bottom {
-            width: 64px;
-            height: 2px;
-            margin: 24px auto 0;
-            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.35);
+            background: linear-gradient(135deg, #e5c14d, #c6a12e);
         }
 
-        .copyright {
-            margin-top: 22px;
-            font-size: 0.8rem;
-            letter-spacing: 0.08em;
-            color: rgba(255, 255, 255, 0.45);
-            pointer-events: none;
+        /* Sections & Cards */
+        section {
+            padding: 40px 0;
+        }
+
+        h2 {
+            font-family: 'Cinzel', Georgia, serif;
+            font-size: clamp(1.5rem, 3vw, 2.1rem);
+            color: var(--gold);
+            text-align: center;
+            margin-bottom: 14px;
+        }
+
+        .section-intro {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 36px;
+            color: var(--text-muted);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-gold);
+            border-radius: 18px;
+            padding: 32px 26px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+        }
+
+        .card h3 {
+            font-family: 'Cinzel', Georgia, serif;
+            font-size: 1.25rem;
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.96rem;
+        }
+
+        /* Inline Links */
+        a.inline-link {
+            color: var(--gold);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            transition: color 0.2s ease;
+        }
+
+        a.inline-link:hover {
+            color: var(--gold-hover);
+        }
+
+        /* Authority Content Box */
+        .content-box {
+            background: linear-gradient(145deg, rgba(20, 18, 12, 0.92), rgba(7, 7, 7, 0.96));
+            border: 1px solid var(--border-gold);
+            border-radius: 20px;
+            padding: 40px 34px;
+            margin-top: 20px;
+        }
+
+        .content-box h2 {
+            text-align: left;
+            margin-bottom: 16px;
+        }
+
+        .content-box p {
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        .content-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* FAQ */
+        .faq-item {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 18px 0;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-item h3 {
+            font-size: 1.05rem;
+            color: #ffffff;
+            margin-bottom: 6px;
+        }
+
+        .faq-item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            padding: 36px 0 48px;
+            border-top: 1px solid var(--border-gold);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.55);
+            font-size: 0.88rem;
+        }
+
+        .footer-links {
+            margin-bottom: 14px;
+        }
+
+        .footer-links a {
+            color: var(--gold);
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
-<body oncontextmenu="return false;">
-    <main class="card">
-        <div class="line"></div>
-        <h1>Thanks for support royal Chauffeur Service</h1>
-        <p>Domain expired</p>
-        <div class="line-bottom"></div>
-    </main>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <header>
+            <div class="line"></div>
+            <p class="eyebrow">Scotland's Premier Executive Travel</p>
+            <h1>Chauffeur Services Edinburgh</h1>
+            <p class="hero-sub">
+                Experience punctual, discreet, and first-class private driver hire across Edinburgh, Scotland, and the United Kingdom. From seamless airport pickups to executive roadshows, every journey is tailored to your schedule.
+            </p>
+            <a href="https://privatedriverengland.co.uk/" class="btn-gold">Book UK &amp; Edinburgh Chauffeur</a>
+            <div class="line" style="margin-top: 32px; margin-bottom: 0;"></div>
+        </header>
 
-    <footer class="copyright">
-        &copy; 2024 Royal Chauffeur Service
-    </footer>
+        <!-- Core Services -->
+        <section id="services">
+            <h2>Executive Chauffeur Solutions</h2>
+            <p class="section-intro">
+                Travel in late-model luxury saloons and spacious MPVs driven by licensed, knowledgeable chauffeurs committed to fixed, transparent pricing.
+            </p>
+            <div class="grid">
+                <article class="card">
+                    <h3>Edinburgh Airport Transfers</h3>
+                    <p>
+                        Enjoy stress-free meet-and-greet pickups at <a href="https://www.edinburghairport.com/" target="_blank" rel="noopener" class="inline-link">Edinburgh Airport (EDI)</a>. We monitor your flight in real time, provide complimentary waiting time, and assist with luggage directly from arrivals to your destination.
+                    </p>
+                </article>
 
-    <script>
-        document.addEventListener('click', function (e) {
-            e.preventDefault();
-            e.stopPropagation();
-        }, true);
+                <article class="card">
+                    <h3>Corporate &amp; Financial Travel</h3>
+                    <p>
+                        Designed for executives attending meetings in Edinburgh's Exchange District or St Andrew Square. Stay productive on the move with quiet cabins, onboard comfort, and strict punctuality for multi-stop roadshows.
+                    </p>
+                </article>
 
-        document.addEventListener('keydown', function (e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-            }
-        }, true);
-    </script>
+                <article class="card">
+                    <h3>Private Edinburgh &amp; Scotland Tours</h3>
+                    <p>
+                        Discover historic landmarks at your own pace, including <a href="https://www.edinburghcastle.scot/" target="_blank" rel="noopener" class="inline-link">Edinburgh Castle</a>, the Royal Mile, and scenic Highlands routes inspired by <a href="https://www.visitscotland.com/" target="_blank" rel="noopener" class="inline-link">VisitScotland</a>.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- UK-Wide Link / Partner Section -->
+        <section id="uk-coverage">
+            <div class="content-box">
+                <h2>Long-Distance Chauffeur Transfers Across the UK</h2>
+                <p>
+                    Need a private driver beyond Scotland? Whether you are travelling from Edinburgh to London, Manchester, Birmingham, or connecting through major English airports, we coordinate seamless city-to-city executive travel.
+                </p>
+                <p>
+                    For nationwide bookings, Heathrow and Gatwick airport transfers, and tailored England chauffeur itineraries, visit our dedicated partner network at <a href="https://privatedriverengland.co.uk/" class="inline-link">Private Driver England</a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- Local FAQ -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="content-box">
+                <div class="faq-item">
+                    <h3>Do you track incoming flights at Edinburgh Airport?</h3>
+                    <p>Yes. Your chauffeur monitors live flight arrival data and automatically adjusts pickup time if your flight lands early or is delayed.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I book a private driver from Edinburgh to London?</h3>
+                    <p>Yes. We offer direct long-distance chauffeur transfers between Edinburgh and London, as well as coordinated UK-wide service through <a href="https://privatedriverengland.co.uk/" class="inline-link">Private Driver England</a>.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is pricing fixed before the journey begins?</h3>
+                    <p>Yes. All quotes are fixed and confirmed upfront with no hidden surge fees.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-links">
+                <a href="#services">Services</a>
+                <a href="#uk-coverage">UK Transfers</a>
+                <a href="#faq">FAQ</a>
+                <a href="https://privatedriverengland.co.uk/">Private Driver England</a>
+            </div>
+            <p>&copy; 2026 Chauffeur Services Edinburgh. All rights reserved.</p>
+        </footer>
+    </div>
 </body>
 </html>
